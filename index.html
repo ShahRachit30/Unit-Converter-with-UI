@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Length Converter - Web Preview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Length Converter</h1>
+        <div class="converter-box">
+            <div class="input-group">
+                <label for="input-value">Enter Value</label>
+                <input type="number" id="input-value" value="1" step="any">
+            </div>
+            
+            <div class="selection-grid">
+                <div class="select-group">
+                    <label for="from-unit">From</label>
+                    <select id="from-unit">
+                        <option value="mm">Millimeter (mm)</option>
+                        <option value="cm">Centimeter (cm)</option>
+                        <option value="m" selected>Meter (m)</option>
+                        <option value="km">Kilometer (km)</option>
+                        <option value="in">Inch (in)</option>
+                        <option value="ft">Foot (ft)</option>
+                        <option value="yd">Yard (yd)</option>
+                        <option value="mi">Mile (mi)</option>
+                    </select>
+                </div>
+                
+                <button id="swap-btn" class="swap-btn">⇅</button>
+                
+                <div class="select-group">
+                    <label for="to-unit">To</label>
+                    <select id="to-unit">
+                        <option value="mm">Millimeter (mm)</option>
+                        <option value="cm">Centimeter (cm)</option>
+                        <option value="m">Meter (m)</option>
+                        <option value="km" selected>Kilometer (km)</option>
+                        <option value="in">Inch (in)</option>
+                        <option value="ft">Foot (ft)</option>
+                        <option value="yd">Yard (yd)</option>
+                        <option value="mi">Mile (mi)</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="result-area">
+                <p class="res-title">Converted Result</p>
+                <h2 id="result-text">0.001 km</h2>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
